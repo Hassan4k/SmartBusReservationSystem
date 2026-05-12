@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "BusService.Controllers.BusController",
+    "Method": "AddBus",
+    "RelativePath": "api/Bus/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BusService.DTOs.BusDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BusService.Controllers.BusController",
+    "Method": "GetAllBuses",
+    "RelativePath": "api/Bus/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BusService.Controllers.BusController",
+    "Method": "DeleteBus",
+    "RelativePath": "api/Bus/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BusService.Controllers.BusController",
+    "Method": "SearchBuses",
+    "RelativePath": "api/Bus/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fromCity",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "toCity",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BusService.Controllers.BusController",
+    "Method": "UpdateBus",
+    "RelativePath": "api/Bus/update/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BusService.DTOs.BusDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
